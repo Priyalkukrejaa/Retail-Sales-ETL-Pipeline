@@ -1,0 +1,15 @@
+2026-12-24 00:49:18,393 | INFO | EXTRACT: read 529 rows from raw_sales.csv
+2026-12-24 00:49:18,484 | INFO | TRANSFORM: 449 clean, 51 rejected, 29 duplicates removed
+2026-12-24 00:49:18,502 | INFO | LOAD: run_id=1 committed (449 inserted, 0 updated, 0 unchanged)
+2026-12-24 00:49:18,506 | INFO | REPORT: data quality report written to reports
+2026-12-24 00:49:19,496 | INFO | PIPELINE COMPLETE: run_id=1 in 0.124s
+2026-12-24 00:49:20,494 | INFO | EXTRACT: read 529 rows from raw_sales.csv
+2026-12-24 00:49:20,607 | INFO | TRANSFORM: 449 clean, 51 rejected, 29 duplicates removed
+2026-12-24 00:49:20,626 | INFO | LOAD: run_id=2 committed (0 inserted, 0 updated, 449 unchanged)
+2026-12-24 00:49:20,631 | INFO | REPORT: data quality report written to reports
+2026-12-24 00:49:21,729 | INFO | PIPELINE COMPLETE: run_id=2 in 0.142s
+2026-12-24 01:27:14,294 | INFO | EXTRACT: read 529 rows from raw_sales.csv
+2026-12-24 01:27:14,430 | INFO | TRANSFORM: 449 clean, 51 rejected, 29 duplicates removed
+2026-12-24 01:27:14,476 | INFO | LOAD: run_id=3 committed (0 inserted, 0 updated, 449 unchanged)
+2026-12-24 01:27:14,488 | INFO | REPORT: data quality report written to reports
+2026-12-24 01:27:20,946 | INFO | PIPELINE COMPLETE: run_id=3 in 0.211s

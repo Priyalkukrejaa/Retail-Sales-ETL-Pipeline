@@ -1,0 +1,4 @@
+pandas>=2.0,<4.0
+numpy>=1.24
+matplotlib>=3.7   # only for --charts
+pytest>=8.0       # only for tests

@@ -1,0 +1,81 @@
+order_id,order_date,customer_id,product_id,product_name,category,quantity,unit_price,discount_pct,region,sales_channel,source_record,rejection_reason
+ORD-00001,2025-01-13,C0071,P002,Mechanical Keyboard,Electronics,2,2360.66,20,North,Website,2,duplicate_exact
+ORD-00002,2025-01-17,C0008,P007,Backpack,Lifestyle,1,1509.02,15,Central,Website,3,duplicate_exact
+ORD-00006,2025-10-02,C0032,P008,,Home,4,5951.52,5,Central,Marketplace,7,missing_product_name
+ORD-00010,2025-08-25,C0098,P003,Water Bottle,Lifestyle,3,438.06,20,Central,Mobile App,11,duplicate_conflicting
+ORD-00011,2025-01-29,C0059,P006,USB-C Hub,Electronics,,2014.86,10,East,Website,12,invalid_quantity
+ORD-00026,not-a-date,C0105,P004,Notebook Set,Stationery,2,228.8,20,West,Marketplace,27,invalid_order_date
+ORD-00027,2025-07-30,C0120,P007,Backpack,Lifestyle,1,inf,20,North,Website,28,invalid_unit_price
+ORD-00032,2025-05-16,C0117,P007,Backpack,Lifestyle,3,1574.38,20,Central,Store,33,duplicate_conflicting
+ORD-00035,2025-04-06,C0018,P002,Mechanical Keyboard,Electronics,5,2283.07,ten,West,Website,36,invalid_discount
+ORD-00041,2025-12-06,C0027,P005,Desk Lamp,Home,2,-50,0,Central,Mobile App,42,invalid_unit_price
+ORD-00050,2025-08-24,C0090,P004,Notebook Set,Stationery,3,abc,0,South,Website,51,invalid_unit_price
+ORD-00056,2025-06-17,,P007,Backpack,Lifestyle,3,1616.4,0,West,Store,57,missing_customer_id
+ORD-00059,2025-12-04,C0022,P003,Water Bottle,Lifestyle,3,400.23,20,Central,Marketplace,60,duplicate_exact
+ORD-00061,2025-09-01,C0019,P004,Notebook Set,Stationery,4,,20,Central,Mobile App,62,invalid_unit_price
+ORD-00063,2025-04-23,C0046,P007,Backpack,,5,1587.66,15,South,Website,64,missing_category
+ORD-00076,2025-11-30,C0011,P002,Mechanical Keyboard,Electronics,1,inf,0,North,Mobile App,77,invalid_unit_price
+ORD-00079,2025-10-22,C0097,P005,Desk Lamp,Home,-2,1413.69,0,North,Mobile App,80,invalid_quantity
+ORD-00084,2025-10-31,C0069,P007,Backpack,Lifestyle,3,1711.48,150,East,Store,85,invalid_discount
+ORD-00086,2025-07-01,C0067,P004,Notebook Set,Stationery,3,238.03,15,East,Website,87,duplicate_exact
+ORD-00088,2025-01-09,C0024,P008,Office Chair,Home,3,6137.13,20,South,Marketplace,89,duplicate_exact
+ORD-00097,2025-09-25,C0098,P004,Notebook Set,Stationery,4,269.34,5,Central,Store,98,duplicate_exact
+ORD-00101,2025-12-26,C0117,P005,Desk Lamp,Home,1,1347.68,5,Central,Mobile App,102,duplicate_exact
+ORD-00129,2025-02-07,C0114,P003,Water Bottle,Lifestyle,3,437.91,5,West,Marketplace,130,duplicate_conflicting
+ORD-00130,2025-06-04,C0051,P008,Office Chair,Home,4,6958.27,0,South,Store,131,duplicate_conflicting
+ORD-00133,2025-11-22,C0049,P004,Notebook Set,Stationery,0,236.58,20,South,Website,134,invalid_quantity
+ORD-00135,2025-06-17,C0107,P005,,Home,2,1221.27,15,East,Marketplace,136,missing_product_name
+ORD-00141,2025-06-05,C0127,P001,Wireless Mouse,Electronics,two,642.69,15,South,Store,142,invalid_quantity
+ORD-00159,2025-10-28,C0085,P001,Wireless Mouse,Electronics,1,686.53,20,West,Website,160,duplicate_exact
+ORD-00164,2025-03-14,C0008,P002,Mechanical Keyboard,Electronics,1,2622.01,0,West,Store,165,duplicate_conflicting
+ORD-00172,2025-01-22,C0112,P007,Backpack,Lifestyle,1,1586.13,0,East,Store,173,duplicate_exact
+ORD-00198,2025-04-24,C0116,P002,Mechanical Keyboard,Electronics,3,2714.15,10,North,Store,199,duplicate_exact
+ORD-00202,2025-05-28,,P002,Mechanical Keyboard,Electronics,3,2310.0,0,West,Store,203,missing_customer_id
+ORD-00204,2025-05-30,,P003,Water Bottle,Lifestyle,1,408.16,0,Central,Store,205,missing_customer_id
+ORD-00209,2099-01-01,C0017,P003,Water Bottle,Lifestyle,4,362.05,0,North,Mobile App,210,future_order_date
+ORD-00211,2025-11-28,C0049,P001,Wireless Mouse,Electronics,5000,679.0,0,East,Marketplace,212,invalid_quantity
+ORD-00226,2025-01-14,C0093,P008,Office Chair,Home,two,6592.95,10,Central,Mobile App,227,invalid_quantity
+ORD-00229,2025-12-15,C0133,P008,Office Chair,Home,3,6015.91,15,Central,Mobile App,230,duplicate_exact
+ORD-00241,2025-03-23,C0128,P004,Notebook Set,Stationery,0,247.35,5,West,Website,242,invalid_quantity
+ORD-00246,2025-07-17,,P002,Mechanical Keyboard,Electronics,4,2631.15,5,Central,Website,247,missing_customer_id
+ORD-00257,2025-03-30,C0118,P006,USB-C Hub,Electronics,5,1839.12,5,East,Store,258,duplicate_conflicting
+ORD-00259,2025-06-12,C0123,P008,Office Chair,Home,3,-99.0,20,East,Marketplace,260,invalid_unit_price
+ORD-00262,yesterday,C0138,P004,Notebook Set,Stationery,3,270.56,20,East,Mobile App,263,invalid_order_date
+ORD-00263,2025-11-12,C0062,P002,Mechanical Keyboard,Electronics,2,2274.47,15,South,Mobile App,264,duplicate_exact
+ORD-00266,2025-02-15,C0060,P001,Wireless Mouse,Electronics,5,732.37,0,South,Store,267,duplicate_exact
+ORD-00267,2025-01-19,C0102,P003,Water Bottle,Lifestyle,4,,20,East,Website,268,invalid_unit_price
+ORD-00277,2025-12-26,,P007,Backpack,Lifestyle,5,1695.58,0,South,Website,278,missing_customer_id
+ORD-00278,2025-09-28,C0093,P008,Office Chair,Home,1,7041.33,0,North,Mobile App,279,duplicate_exact
+ORD-00282,2025-10-24,C0019,P004,Notebook Set,Stationery,2.5,245.2,20,North,Website,283,invalid_quantity
+ORD-00283,2025-08-30,C0009,P002,Mechanical Keyboard,Electronics,3,2453.45,0,West,Marketplace,284,duplicate_exact
+ORD-00290,2025-01-29,C0036,P004,,Stationery,5,273.58,0,Central,Marketplace,291,missing_product_name
+ORD-00297,31/02/2025,C0138,P006,USB-C Hub,Electronics,2,1728.67,10,Central,Website,298,invalid_order_date
+ORD-00305,2025-06-30,C0044,P003,Water Bottle,Lifestyle,5000,416.58,10,South,Website,306,invalid_quantity
+ORD-00306,2025-02-08,C0013,P001,Wireless Mouse,Electronics,2.5,686.75,20,South,Website,307,invalid_quantity
+ORD-00312,2025-12-01,C0009,P002,Mechanical Keyboard,Electronics,1,2451.66,-5,Central,Store,313,invalid_discount
+ORD-00321,2025-05-18,C0040,P002,Mechanical Keyboard,Electronics,4,2604.8,20,South,Store,322,duplicate_exact
+ORD-00330,2025-06-21,C0111,P008,Office Chair,Home,5,6026.03,5,Central,Mobile App,331,duplicate_conflicting
+ORD-00336,2099-01-01,C0138,P006,USB-C Hub,Electronics,5,1951.48,0,North,Mobile App,337,future_order_date
+ORD-00342,2025-13-01,C0113,P008,Office Chair,Home,4,6263.62,5,North,Website,343,invalid_order_date
+ORD-00344,2025-06-19,,P003,Water Bottle,Lifestyle,4,377.6,10,South,Mobile App,345,missing_customer_id
+ORD-00348,2025-11-09,C0101,P007,Backpack,Lifestyle,5,1475.63,5,West,Mobile App,349,duplicate_exact
+ORD-00361,2025-12-27,C0075,P006,USB-C Hub,Electronics,3,1926.62,15,North,Mobile App,362,duplicate_exact
+ORD-00374,2025-13-01,C0099,P002,Mechanical Keyboard,Electronics,1,2614.34,0,North,Marketplace,375,invalid_order_date
+ORD-00377,31/02/2025,C0023,P008,Office Chair,Home,1,6031.09,0,Central,Store,378,invalid_order_date
+ORD-00381,yesterday,C0004,P002,Mechanical Keyboard,Electronics,3,2715.88,0,West,Store,382,invalid_order_date
+ORD-00387,2025-02-14,C0112,P004,Notebook Set,Stationery,1,abc,15,North,Marketplace,388,invalid_unit_price
+ORD-00403,2025-08-11,C0034,P001,Wireless Mouse,Electronics,2,669.88,5,West,Marketplace,404,duplicate_conflicting
+ORD-00405,2025-02-24,C0043,P003,Water Bottle,,4,396.29,10,North,Marketplace,406,missing_category
+ORD-00413,2025-01-26,C0044,P008,Office Chair,Home,5,6412.12,20,West,Store,414,duplicate_exact
+ORD-00428,2025-08-12,C0125,P003,Water Bottle,Lifestyle,3,-99.0,15,Central,Marketplace,429,invalid_unit_price
+ORD-00430,2025-01-01,C0101,P003,Water Bottle,Lifestyle,5,361.68,-5,East,Mobile App,431,invalid_discount
+ORD-00432,2025-11-22,C0023,P003,Water Bottle,Lifestyle,3,394.74,5,South,Mobile App,433,duplicate_exact
+ORD-00437,2025-06-23,C0124,P002,Mechanical Keyboard,,1,2464.68,20,South,Store,438,missing_category
+ORD-00442,2025-06-07,C0102,P002,Mechanical Keyboard,Electronics,0,2493.55,20,East,Website,443,invalid_quantity
+ORD-00456,2025-12-23,C0026,P008,Office Chair,Home,2,6023.77,20,Atlantis,Marketplace,457,unknown_region
+ORD-00457,2025-08-02,C0023,P005,Desk Lamp,Home,2,1283.86,150,West,Marketplace,458,invalid_discount
+ORD-00459,2025-03-30,C0050,P001,Wireless Mouse,Electronics,2,746.11,ten,North,Store,460,invalid_discount
+ORD-00474,2025-12-02,C0023,P006,USB-C Hub,Electronics,2,1844.04,20,East,Store,475,duplicate_exact
+ORD-00475,2025-07-10,C0067,P006,USB-C Hub,Electronics,-2,1820.78,0,West,Website,476,invalid_quantity
+ORD-00493,2025-10-08,C0128,P001,Wireless Mouse,Electronics,-2,725.31,10,East,Mobile App,494,invalid_quantity
+ORD-00499,2025-07-10,C0088,P002,Mechanical Keyboard,Electronics,2,2305.99,10,Atlantis,Marketplace,500,unknown_region
